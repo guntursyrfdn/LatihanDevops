@@ -20,3 +20,8 @@ app.get('/health', (req, res) => {
 app.listen(PORT, () => {
   console.log(`Server berjalan pada port ${PORT}`);
 });
+
+// Endpoint versi
+app.get('/version', (req, res) => {
+  res.json({ version: '1.1.0' });
+});
