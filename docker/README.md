@@ -4,7 +4,6 @@
 
 ```bash
 docker compose up -d --build
-docker ps
 curl http://localhost:3000/health
 docker ps
 docker compose logs -f
